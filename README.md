@@ -31,7 +31,6 @@ An intelligent geospatial decision-support framework that combines satellite rem
 <img src="https://img.shields.io/badge/License-MIT-blue">
 </p>
 
-> ⚠️ **Before submitting:** confirm the team name, author names, and Team ID badges above are correct against your official hackathon registration.
 
 ---
 
